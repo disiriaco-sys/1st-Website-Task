@@ -336,8 +336,8 @@ p {
     width: 50px;
     height: 50px;
     background-color: #2C2C2C;
-    -webkit-mask-image: url(../assets/icons/building.svg);
-    mask-image: url(../assets/icons/building.svg);
+    -webkit-mask-image: url(../Assets/icons/building.svg);
+    mask-image: url(../Assets/icons/building.svg);
 }
 
 .icon-car {
