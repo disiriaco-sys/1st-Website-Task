@@ -221,7 +221,7 @@ p {
     background-size: cover;
     margin-top: 70px;
     position: relative;
-    z-index: 2;
+    z-index: 3;
 }
 
 .dv1 {
