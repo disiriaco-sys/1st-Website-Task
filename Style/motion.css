@@ -1,0 +1,377 @@
+/* Our Category Motion Start */
+.card::before,
+.card::after {
+    content: "";
+    position: absolute;
+    border-radius: 10px;
+    background-color: #b7aa9855;
+    transition: 1s ease;
+    z-index: -1;
+}
+
+.le-ct::after {
+    top: 0;
+    left: 0;
+    width: 0px;
+    height: 0px;
+}
+
+.le-ct:hover::after,
+.le-cb:hover::after {
+    width: 100%;
+    height: 100%;
+}
+
+.le-cb::after {
+    bottom: 0;
+    left: 0;
+    width: 0px;
+    height: 0px;
+}
+
+.md::before {
+    bottom: 0;
+    right: 0;
+    width: 0px;
+    height: 0px;
+}
+
+.md:hover::before {
+    width: 50%;
+    height: 100%;
+    border-radius: 0px 10px 10px 0px;
+}
+
+.md::after {
+    top: 0;
+    left: 0;
+    width: 0px;
+    height: 0px;
+}
+
+.md:hover::after {
+    width: 50%;
+    height: 100%;
+    border-radius: 10px 0px 0px 10px;
+}
+
+.rt-ct::after {
+    Top: 0;
+    right: 0;
+    width: 0px;
+    height: 0px;
+}
+
+.rt-cb::after {
+    bottom: 0;
+    right: 0;
+    width: 0px;
+    height: 0px;
+}
+
+.rt-ct:hover::after,
+.rt-cb:hover::after {
+    width: 100%;
+    height: 100%;
+}
+
+.top-full::after {
+    left: 0px;
+    top: 0;
+    width: 100%;
+    height: 0px;
+}
+
+.btm-full::after {
+    left: 0px;
+    bottom: 0;
+    width: 100%;
+    height: 0px;
+}
+
+.top-full:hover::after,
+.btm-full:hover::after {
+    height: 100%;
+}
+
+/* Our Category Motion End */
+
+/* Explore Villas Motion Start  */
+
+.card-img::before,
+.card-img::after {
+    background-color: #d6b065c4;
+    z-index: 0;
+}
+
+.md-s::before {
+    left: 0%;
+    width: 0%;
+    height: 100%;
+    border-radius: 10px 0px 0px 10px;
+}
+
+.md-s:hover::before,
+.md-s:hover::after {
+    width: 50%;
+}
+
+.md-s::after {
+    right: 0%;
+    width: 0%;
+    height: 100%;
+    border-radius: 0px 10px 10px 0px;
+}
+
+.le-s::after {
+    top: 0%;
+    left: 0%;
+    width: 0%;
+    height: 100%;
+}
+
+.rt-s::after {
+    top: 0%;
+    right: 0%;
+    width: 0%;
+    height: 100%;
+}
+
+.le-s:hover::after,
+.rt-s:hover::after {
+    width: 100%;
+}
+
+/* Explore Villas Motion End  */
+
+
+/* Explore Cars Motion Start  */
+
+.card-serv::before,
+.card-serv::after {
+    background-color: #2C2C2C;
+    z-index: -1;
+}
+
+/* Explore Cars Motion End  */
+
+
+/* Pricing Start */
+
+.card-pricing::before,
+.card-pricing::after {
+    background-color: #d6b0652a;
+}
+
+/* ######## Half Top Bottom - Left - Vertical */
+.htb-le-ve::before {
+    left: 0;
+    top: 0;
+    width: 50%;
+    height: 0%;
+}
+
+.htb-le-ve:hover::before {
+    width: 50%;
+    height: 100%;
+    border-radius: 10px 0px 0px 10px;
+}
+
+.htb-le-ve::after {
+    right: 0;
+    bottom: 0;
+    width: 50%;
+    height: 0%;
+    transition-delay: 0.2s;
+}
+
+.htb-le-ve:hover::after {
+    width: 50%;
+    height: 100%;
+    border-radius: 0px 10px 10px 0px;
+}
+
+/* ######## Half Top Bottom - Left - Vertical */
+
+/* ######## Half Top Bottom - Right - Vertical */
+.htb-rt-ve::before {
+    right: 0;
+    top: 0;
+    width: 50%;
+    height: 0%;
+}
+
+.htb-rt-ve:hover::before {
+    width: 50%;
+    height: 100%;
+    border-radius: 0px 10px 10px 0px;
+
+}
+
+.htb-rt-ve::after {
+    left: 0;
+    bottom: 0;
+    width: 50%;
+    height: 0%;
+    transition-delay: 0.2s;
+}
+
+.htb-rt-ve:hover::after {
+    width: 50%;
+    height: 100%;
+    border-radius: 10px 0px 0px 10px;
+}
+
+/* ######## Half Top Bottom - Right - Vertical */
+
+/* ######## Half Top Bottom - Middle - Vertical */
+.htb-md-ve::before {
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 0%;
+}
+
+.htb-md-ve:hover::before {
+    height: 56%;
+    border-radius: 10px 10px 0px 0px;
+}
+
+.htb-md-ve::after {
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 0%;
+    /* transition-delay: 0.2s; */
+}
+
+.htb-md-ve:hover::after {
+    height: 44%;
+    border-radius: 0px 0px 10px 10px;
+}
+
+/* ######## Half Top Bottom - Middle - Vertical */
+
+/* Pricing End */
+
+/* Under Construction Section Start */
+
+/* Half Top bottom - left - Under Start */
+.htb-le-un::before {
+    left: 0;
+    top: 0;
+    width: 0%;
+    height: 0%;
+}
+
+.htb-le-un:hover:before {
+    width: 100%;
+    height: 50%;
+    border-radius: 10px 10px 0px 0px;
+}
+
+.htb-le-un::after {
+    right: 0;
+    bottom: 0;
+    width: 0%;
+    height: 0%;
+}
+
+.htb-le-un:hover::after {
+    width: 100%;
+    height: 50%;
+    border-radius: 0px 0px 10px 10px;
+}
+
+/* Half Top bottom - left - Under Start */
+
+/* Half Top bottom - Right - Under Start */
+.htb-rt-un::before {
+    right: 0;
+    top: 0;
+    width: 0%;
+    height: 0%;
+}
+
+.htb-rt-un:hover:before {
+    width: 100%;
+    height: 50%;
+    border-radius: 10px 10px 0px 0px;
+}
+
+.htb-rt-un::after {
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 0%;
+}
+
+.htb-rt-un:hover::after {
+    width: 100%;
+    height: 50%;
+    border-radius: 0px 0px 10px 10px;
+}
+
+/* Half Top bottom - Right - Under Start */
+
+/* Quarter Top bottom - Middle - Under || under-con-TWIN || Start */
+.qt-md-un::before {
+    left: 0;
+    top: 0;
+    width: 0%;
+    height: 0%;
+}
+
+.qt-md-un:hover:before {
+    width: 50%;
+    height: 55.6%;
+    border-radius: 10px 0px 0px 0px;
+}
+
+.qt-md-un::after {
+    right: 0;
+    top: 0;
+    width: 0%;
+    height: 0%;
+}
+
+.qt-md-un:hover::after {
+    width: 50%;
+    height: 55.6%;
+    border-radius: 0px 10px 0px 0px;
+}
+
+/* Quarter Top bottom - Middle - Under || under-con-TWIN || End */
+
+/* ++++++ */
+
+/* Quarter Top bottom - Middle - Under || under-con || Start */
+.qb-md-un::before {
+    right: 0;
+    bottom: 0;
+    width: 0%;
+    height: 0%;
+}
+
+.qb-md-un:hover:before {
+    width: 50%;
+    height: 50%;
+    border-radius: 0px 0px 10px 0px;
+}
+
+.qb-md-un::after {
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 0%;
+}
+
+.qb-md-un:hover::after {
+    width: 50%;
+    height: 50%;
+    border-radius: 0px 0px 0px 10px;
+}
+
+/* Quarter Top bottom - Middle - Under || under-con || End */
+
+/* Under Construction Section End */
